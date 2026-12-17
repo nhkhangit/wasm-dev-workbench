@@ -9,7 +9,7 @@ description = "Local-first developer utilities compiled from Rust to WebAssembly
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-base64 = "0.22"
+base64 = "0.23"
 hex = "0.4"
 hmac = "0.12"
 serde = { version = "1", features = ["derive"] }
