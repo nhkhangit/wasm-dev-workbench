@@ -22,6 +22,10 @@ flowchart LR
 - **Crypto Digest (`digest.rs`)**: Pure-Rust `SHA-256` and `HMAC-SHA256` hex computation.
 - **Canonical JSON & Structural Diff (`json_diff.rs`)**: Deterministic key sorting and top-level key comparison (`added`, `removed`, `changed`).
 
+## Reproduce a traffic estimate in the browser
+
+[Open the capacity estimator with a sample workload](https://tools.geometal.store/capacity-estimator?dau=1000000&req=100&peak=8&payloadKb=1&readPct=99). One million daily users making 100 requests each average about 1,157 requests per second. An 8× peak raises that to about 9,259. Change the multiplier and run the estimate again to see how peak read and write rates change.
+
 ## Build & Verify
 
 ```bash
